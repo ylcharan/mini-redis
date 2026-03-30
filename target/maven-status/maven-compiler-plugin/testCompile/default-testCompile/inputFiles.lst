@@ -1,0 +1,5 @@
+/Users/vikasy/projects/java-projects/redis-mini/src/test/java/com/miniredis/cluster/ConsistentHashRingTest.java
+/Users/vikasy/projects/java-projects/redis-mini/src/test/java/com/miniredis/integration/RedisIntegrationTest.java
+/Users/vikasy/projects/java-projects/redis-mini/src/test/java/com/miniredis/persistence/WALTest.java
+/Users/vikasy/projects/java-projects/redis-mini/src/test/java/com/miniredis/protocol/RespDecoderTest.java
+/Users/vikasy/projects/java-projects/redis-mini/src/test/java/com/miniredis/store/InMemoryStoreTest.java

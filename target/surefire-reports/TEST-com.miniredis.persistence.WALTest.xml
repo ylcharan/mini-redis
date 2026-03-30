@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.miniredis.persistence.WALTest" time="0.03" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/vikasy/projects/java-projects/redis-mini/target/test-classes:/Users/vikasy/projects/java-projects/redis-mini/target/classes:/Users/vikasy/.m2/repository/io/netty/netty-all/4.1.108.Final/netty-all-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-buffer/4.1.108.Final/netty-buffer-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec/4.1.108.Final/netty-codec-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-dns/4.1.108.Final/netty-codec-dns-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-haproxy/4.1.108.Final/netty-codec-haproxy-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-http/4.1.108.Final/netty-codec-http-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-http2/4.1.108.Final/netty-codec-http2-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-memcache/4.1.108.Final/netty-codec-memcache-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-mqtt/4.1.108.Final/netty-codec-mqtt-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-redis/4.1.108.Final/netty-codec-redis-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-smtp/4.1.108.Final/netty-codec-smtp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-socks/4.1.108.Final/netty-codec-socks-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-stomp/4.1.108.Final/netty-codec-stomp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-xml/4.1.108.Final/netty-codec-xml-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-common/4.1.108.Final/netty-common-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-handler/4.1.108.Final/netty-handler-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-unix-common/4.1.108.Final/netty-transport-native-unix-common-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-handler-proxy/4.1.108.Final/netty-handler-proxy-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-handler-ssl-ocsp/4.1.108.Final/netty-handler-ssl-ocsp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver/4.1.108.Final/netty-resolver-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns/4.1.108.Final/netty-resolver-dns-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport/4.1.108.Final/netty-transport-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-rxtx/4.1.108.Final/netty-transport-rxtx-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-sctp/4.1.108.Final/netty-transport-sctp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-udt/4.1.108.Final/netty-transport-udt-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-classes-epoll/4.1.108.Final/netty-transport-classes-epoll-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-classes-kqueue/4.1.108.Final/netty-transport-classes-kqueue-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns-classes-macos/4.1.108.Final/netty-resolver-dns-classes-macos-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-epoll/4.1.108.Final/netty-transport-native-epoll-4.1.108.Final-linux-x86_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-epoll/4.1.108.Final/netty-transport-native-epoll-4.1.108.Final-linux-aarch_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-epoll/4.1.108.Final/netty-transport-native-epoll-4.1.108.Final-linux-riscv64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-kqueue/4.1.108.Final/netty-transport-native-kqueue-4.1.108.Final-osx-x86_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-kqueue/4.1.108.Final/netty-transport-native-kqueue-4.1.108.Final-osx-aarch_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns-native-macos/4.1.108.Final/netty-resolver-dns-native-macos-4.1.108.Final-osx-x86_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns-native-macos/4.1.108.Final/netty-resolver-dns-native-macos-4.1.108.Final-osx-aarch_64.jar:/Users/vikasy/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/vikasy/.m2/repository/ch/qos/logback/logback-classic/1.5.3/logback-classic-1.5.3.jar:/Users/vikasy/.m2/repository/ch/qos/logback/logback-core/1.5.3/logback-core-1.5.3.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/vikasy/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/vikasy/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/vikasy/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/vikasy/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/vikasy/.m2/repository/redis/clients/jedis/5.1.2/jedis-5.1.2.jar:/Users/vikasy/.m2/repository/org/apache/commons/commons-pool2/2.12.0/commons-pool2-2.12.0.jar:/Users/vikasy/.m2/repository/org/json/json/20231013/json-20231013.jar:/Users/vikasy/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/vikasy/projects/java-projects/redis-mini/target/surefire/surefirebooter-20260331003017953_3.jar /Users/vikasy/projects/java-projects/redis-mini/target/surefire 2026-03-31T00-30-17_897-jvmRun1 surefire-20260331003017953_1tmp surefire_0-20260331003017953_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/vikasy/projects/java-projects/redis-mini/target/test-classes:/Users/vikasy/projects/java-projects/redis-mini/target/classes:/Users/vikasy/.m2/repository/io/netty/netty-all/4.1.108.Final/netty-all-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-buffer/4.1.108.Final/netty-buffer-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec/4.1.108.Final/netty-codec-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-dns/4.1.108.Final/netty-codec-dns-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-haproxy/4.1.108.Final/netty-codec-haproxy-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-http/4.1.108.Final/netty-codec-http-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-http2/4.1.108.Final/netty-codec-http2-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-memcache/4.1.108.Final/netty-codec-memcache-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-mqtt/4.1.108.Final/netty-codec-mqtt-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-redis/4.1.108.Final/netty-codec-redis-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-smtp/4.1.108.Final/netty-codec-smtp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-socks/4.1.108.Final/netty-codec-socks-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-stomp/4.1.108.Final/netty-codec-stomp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-codec-xml/4.1.108.Final/netty-codec-xml-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-common/4.1.108.Final/netty-common-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-handler/4.1.108.Final/netty-handler-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-unix-common/4.1.108.Final/netty-transport-native-unix-common-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-handler-proxy/4.1.108.Final/netty-handler-proxy-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-handler-ssl-ocsp/4.1.108.Final/netty-handler-ssl-ocsp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver/4.1.108.Final/netty-resolver-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns/4.1.108.Final/netty-resolver-dns-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport/4.1.108.Final/netty-transport-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-rxtx/4.1.108.Final/netty-transport-rxtx-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-sctp/4.1.108.Final/netty-transport-sctp-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-udt/4.1.108.Final/netty-transport-udt-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-classes-epoll/4.1.108.Final/netty-transport-classes-epoll-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-classes-kqueue/4.1.108.Final/netty-transport-classes-kqueue-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns-classes-macos/4.1.108.Final/netty-resolver-dns-classes-macos-4.1.108.Final.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-epoll/4.1.108.Final/netty-transport-native-epoll-4.1.108.Final-linux-x86_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-epoll/4.1.108.Final/netty-transport-native-epoll-4.1.108.Final-linux-aarch_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-epoll/4.1.108.Final/netty-transport-native-epoll-4.1.108.Final-linux-riscv64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-kqueue/4.1.108.Final/netty-transport-native-kqueue-4.1.108.Final-osx-x86_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-transport-native-kqueue/4.1.108.Final/netty-transport-native-kqueue-4.1.108.Final-osx-aarch_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns-native-macos/4.1.108.Final/netty-resolver-dns-native-macos-4.1.108.Final-osx-x86_64.jar:/Users/vikasy/.m2/repository/io/netty/netty-resolver-dns-native-macos/4.1.108.Final/netty-resolver-dns-native-macos-4.1.108.Final-osx-aarch_64.jar:/Users/vikasy/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/vikasy/.m2/repository/ch/qos/logback/logback-classic/1.5.3/logback-classic-1.5.3.jar:/Users/vikasy/.m2/repository/ch/qos/logback/logback-core/1.5.3/logback-core-1.5.3.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/vikasy/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/vikasy/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/vikasy/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/vikasy/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/vikasy/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/vikasy/.m2/repository/redis/clients/jedis/5.1.2/jedis-5.1.2.jar:/Users/vikasy/.m2/repository/org/apache/commons/commons-pool2/2.12.0/commons-pool2-2.12.0.jar:/Users/vikasy/.m2/repository/org/json/json/20231013/json-20231013.jar:/Users/vikasy/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/vikasy"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/vikasy/projects/java-projects/redis-mini"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/vikasy/projects/java-projects/redis-mini/target/surefire/surefirebooter-20260331003017953_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="24.0.2"/>
+    <property name="user.name" value="vikasy"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.3.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/vikasy/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="/Users/vikasy/projects/java-projects/redis-mini"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/vikasy/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="24.0.2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="recoverMissingFile" classname="com.miniredis.persistence.WALTest" time="0.011">
+    <system-out><![CDATA[00:30:18.546 [main] INFO  c.miniredis.persistence.WALRecover - No WAL file found at /nonexistent/path/wal.log — starting fresh
+]]></system-out>
+  </testcase>
+  <testcase name="recoverSkipsCorrupt" classname="com.miniredis.persistence.WALTest" time="0.004">
+    <system-out><![CDATA[00:30:18.553 [main] INFO  c.miniredis.persistence.WALRecover - Replaying WAL: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit3155697630280536556/test-wal.log
+00:30:18.553 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: SET good value
+00:30:18.554 [main] INFO  c.miniredis.persistence.WALRecover - WAL replay: 1 commands replayed, 0 skipped
+]]></system-out>
+  </testcase>
+  <testcase name="appendsCommands" classname="com.miniredis.persistence.WALTest" time="0.002">
+    <system-out><![CDATA[00:30:18.556 [main] INFO  com.miniredis.persistence.WALWriter - WAL opened: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit12198126809389710249/test-wal.log
+00:30:18.557 [main] INFO  com.miniredis.persistence.WALWriter - WAL closed: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit12198126809389710249/test-wal.log
+]]></system-out>
+  </testcase>
+  <testcase name="recoverDel" classname="com.miniredis.persistence.WALTest" time="0.002">
+    <system-out><![CDATA[00:30:18.558 [main] INFO  com.miniredis.persistence.WALWriter - WAL opened: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit15523623904829713337/test-wal.log
+00:30:18.558 [main] INFO  com.miniredis.persistence.WALWriter - WAL closed: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit15523623904829713337/test-wal.log
+00:30:18.559 [main] INFO  c.miniredis.persistence.WALRecover - Replaying WAL: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit15523623904829713337/test-wal.log
+00:30:18.559 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: SET key val
+00:30:18.559 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: DEL key
+00:30:18.559 [main] INFO  c.miniredis.persistence.WALRecover - WAL replay: 2 commands replayed, 0 skipped
+]]></system-out>
+  </testcase>
+  <testcase name="recoverSet" classname="com.miniredis.persistence.WALTest" time="0.002">
+    <system-out><![CDATA[00:30:18.561 [main] INFO  com.miniredis.persistence.WALWriter - WAL opened: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit73811687479320247/test-wal.log
+00:30:18.561 [main] INFO  com.miniredis.persistence.WALWriter - WAL closed: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit73811687479320247/test-wal.log
+00:30:18.561 [main] INFO  c.miniredis.persistence.WALRecover - Replaying WAL: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit73811687479320247/test-wal.log
+00:30:18.561 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: SET mykey myvalue
+00:30:18.561 [main] INFO  c.miniredis.persistence.WALRecover - WAL replay: 1 commands replayed, 0 skipped
+]]></system-out>
+  </testcase>
+  <testcase name="recoverFlushAll" classname="com.miniredis.persistence.WALTest" time="0.002">
+    <system-out><![CDATA[00:30:18.563 [main] INFO  com.miniredis.persistence.WALWriter - WAL opened: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit17674944746965877213/test-wal.log
+00:30:18.563 [main] INFO  com.miniredis.persistence.WALWriter - WAL closed: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit17674944746965877213/test-wal.log
+00:30:18.564 [main] INFO  c.miniredis.persistence.WALRecover - Replaying WAL: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit17674944746965877213/test-wal.log
+00:30:18.564 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: SET k1 v1
+00:30:18.564 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: SET k2 v2
+00:30:18.564 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: FLUSHALL 
+00:30:18.564 [main] DEBUG c.miniredis.command.CommandExecutor - Executing: SET k3 v3
+00:30:18.564 [main] INFO  c.miniredis.persistence.WALRecover - WAL replay: 4 commands replayed, 0 skipped
+]]></system-out>
+  </testcase>
+  <testcase name="appendsTimestamp" classname="com.miniredis.persistence.WALTest" time="0.003">
+    <system-out><![CDATA[00:30:18.565 [main] INFO  com.miniredis.persistence.WALWriter - WAL opened: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit7459887126197935166/test-wal.log
+00:30:18.566 [main] INFO  com.miniredis.persistence.WALWriter - WAL closed: /var/folders/v3/sk009sc90tb40kl93469l5880000gn/T/junit7459887126197935166/test-wal.log
+]]></system-out>
+  </testcase>
+</testsuite>
